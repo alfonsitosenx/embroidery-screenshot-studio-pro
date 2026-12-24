@@ -27,7 +27,7 @@ The installer includes everything the app needs; nothing else has to be installe
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- Internet only for licence activation — rendering is fully offline
+- Internet only to activate and periodically confirm your licence — rendering is fully offline
 
 ## Free and licensed
 
