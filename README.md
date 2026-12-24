@@ -12,7 +12,7 @@ The installer includes everything the app needs; nothing else has to be installe
 
 ## What it does
 
-- **Reads 40 embroidery formats** — `.pes`, `.dst`, `.jef`, `.vp3`, `.exp`, `.hus`, `.vip`, `.xxx`, `.sew`, `.pec` and more
+- **Reads 40 embroidery formats** — `.pes`, `.dst`, `.jef`, `.vp3`, `.exp`, `.hus`, `.xxx`, `.sew`, `.pec` and more
 - **Its own render engine** — threads are drawn as real stitches with a sheen highlight and a soft drop shadow, not a flat line dump
 - **Backgrounds** — white, off-white, linen, light grey, charcoal, black, any custom colour, or fully transparent PNG/WEBP
 - **Fabric texture** that makes the ground read as cloth
