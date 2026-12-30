@@ -6,7 +6,7 @@ Windows app by [Excess Pro Net LLC](https://excesspronet.com) that turns a whole
 
 ## Download
 
-**[Latest release](https://github.com/alfonsitosenx/embroidery-screenshot-studio-pro/releases/latest)** — `EmbroideryScreenshotStudioPro_Setup_1.0.1.exe` (21 MB)
+**[Latest release](https://github.com/alfonsitosenx/embroidery-screenshot-studio-pro/releases/latest)** — `EmbroideryScreenshotStudioPro_Setup_1.0.2.exe` (21 MB)
 
 The installer includes everything the app needs; nothing else has to be installed.
 
@@ -42,6 +42,6 @@ The installer includes everything the app needs; nothing else has to be installe
 
 ---
 
-SHA-256 of the installer: `53d2adebe8436a6307b0494996b60d479d63611a35554a652fb275ea5be3f970`
+SHA-256 of the installer: `01fb66e78d7511774a6ed8653b92946e6375d15d8a6473ad40cae7f49e538d5a`
 
 © 2026 Excess Pro Net LLC, Wyoming, USA.
